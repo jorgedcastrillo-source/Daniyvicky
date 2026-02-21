@@ -1,1 +1,139 @@
-# Daniyvicky
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daniel & Vicky</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Montserrat:wght@300&family=Cormorant+Garamond:ital@1&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family:'Montserrat', sans-serif;
+  color:#4A3F35;
+  background: linear-gradient(to bottom, #F6E9DC 0%, #D8A7A1 50%, #4A3F35 100%);
+  overflow-x:hidden;
+  text-align:center;
+}
+
+section {
+  padding:100px 20px;
+  animation: fadeIn 2s ease forwards;
+  opacity:0;
+}
+
+section:nth-child(1){animation-delay:1s;}
+section:nth-child(2){animation-delay:3s;}
+section:nth-child(3){animation-delay:5s;}
+section:nth-child(4){animation-delay:7s;}
+section:nth-child(5){animation-delay:9s;}
+
+h1 {
+  font-family:'Playfair Display', serif;
+  font-size:3em;
+}
+
+.verse {
+  font-family:'Cormorant Garamond', serif;
+  font-style:italic;
+  font-size:1.5em;
+  margin-top:30px;
+}
+
+button {
+  background:#E6B85C;
+  border:none;
+  padding:15px 30px;
+  font-size:1em;
+  border-radius:30px;
+  cursor:pointer;
+  margin-top:30px;
+  transition:0.3s;
+}
+
+button:hover {
+  background:#C97B63;
+  color:white;
+}
+
+@keyframes fadeIn {
+  to {opacity:1;}
+}
+
+.firefly {
+  position:fixed;
+  width:6px;
+  height:6px;
+  background:#E6B85C;
+  border-radius:50%;
+  opacity:0.8;
+  animation: float 10s infinite ease-in-out;
+}
+
+@keyframes float {
+  0% {transform:translateY(0);}
+  50% {transform:translateY(-200px);}
+  100% {transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<section>
+  <h1>Daniel & Vicky</h1>
+  <p>Hay una felicidad que nace en lo simple…<br>
+  en las risas compartidas,<br>
+  en los abrazos que se vuelven hogar.</p>
+</section>
+
+<section>
+  <h1>Nos Casamos</h1>
+  <p>Elegimos caminar juntos,<br>
+  vivir marcados por la felicidad,<br>
+  y celebrar el amor que nos une.</p>
+</section>
+
+<section>
+  <p><strong>Sábado XX de XXXX 2026</strong><br>
+  18:30 hs<br>
+  [Nombre del lugar]<br>
+  [Dirección]</p>
+</section>
+
+<section>
+  <div class="verse">
+  “Me llevó a la casa del banquete,<br>
+  y su bandera sobre mí fue amor.”<br>
+  — Cantares 2:4
+  </div>
+</section>
+
+<section>
+  <p>Comenzaremos bajo la luz del día<br>
+  y celebraremos hasta que el cielo<br>
+  se llene de estrellas.</p>
+
+  <button onclick="window.open('https://wa.me/549XXXXXXXXXX?text=Hola%20Daniel%20y%20Vicky%20%F0%9F%92%9B%20Confirmamos%20nuestra%20presencia!','_blank')">
+  Confirmar asistencia 💛
+  </button>
+</section>
+
+<script>
+for(let i=0;i<25;i++){
+  let f=document.createElement("div");
+  f.className="firefly";
+  f.style.left=Math.random()*100+"vw";
+  f.style.top=Math.random()*100+"vh";
+  f.style.animationDuration=(8+Math.random()*5)+"s";
+  document.body.appendChild(f);
+}
+</script>
+
+</body>
+</html>
